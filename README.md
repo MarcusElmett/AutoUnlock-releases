@@ -53,3 +53,7 @@ Vous partez d’un lien SoundCloud ? AutoUnlock repère le lien Hypeddit ou Drop
 - Épinglage de la fenêtre au premier plan
 - Choix du dossier de téléchargement
 - Notification sonore à la fin du téléchargement, désactivable
+
+## Sous le capot
+
+AutoUnlock est une application macOS native développée en SwiftUI. Son moteur Python pilote une copie dédiée de Chrome via Selenium, avec un profil séparé de votre navigateur habituel. Les mises à jour sont proposées dans l’app via Sparkle.
