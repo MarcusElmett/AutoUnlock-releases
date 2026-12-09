@@ -19,7 +19,11 @@ Télécharge des morceaux depuis des liens Hypeddit, Droploud ou SoundCloud.
 </table>
 
 <details>
-<summary>Agrandir Studio, Bauhaus et Acide</summary>
+<summary>Voir les quatre thèmes en grand</summary>
+
+**Métro**
+
+<img src="media/metro.webp" width="520" alt="Thème Métro avec le parcours terminé et le fichier Your Track (Club Mix) enregistré.">
 
 **Studio**
 
