@@ -13,7 +13,7 @@ Télécharge des morceaux depuis des liens Hypeddit, Droploud ou SoundCloud.
     <td valign="top">
       <img src="media/studio.webp" width="142" alt="Aperçu du thème Studio."><br>Studio<br>
       <img src="media/bauhaus.webp" width="142" alt="Aperçu du thème Bauhaus."><br>Bauhaus<br>
-      <img src="media/acid.webp" width="142" alt="Aperçu du thème Acide."><br>Acide
+      <img src="media/acid.webp" width="142" alt="Aperçu du thème Acid."><br>Acid
     </td>
   </tr>
 </table>
@@ -33,9 +33,9 @@ Télécharge des morceaux depuis des liens Hypeddit, Droploud ou SoundCloud.
 
 <img src="media/bauhaus.webp" width="520" alt="Interface Bauhaus sur fond bleu, avec le résultat et les étapes.">
 
-**Acide**
+**Acid**
 
-<img src="media/acid.webp" width="520" alt="Interface Acide sur fond vert, avec les étapes dans un panneau sombre.">
+<img src="media/acid.webp" width="520" alt="Interface Acid sur fond vert, avec les étapes dans un panneau sombre.">
 
 </details>
 
