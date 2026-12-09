@@ -1,4 +1,12 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
-  <channel><title>AutoUnlock</title></channel>
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>AutoUnlock</title>
+    <item>
+      <title>AutoUnlock 2.0.20261209144002</title>
+      <sparkle:version>2.0.20261209144002</sparkle:version>
+      <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
+      <enclosure url="https://github.com/MarcusElmett/AutoUnlock-releases/releases/download/build-2.0.20261209144002/AutoUnlock-2.0.20261209144002.zip" length="22399215" type="application/octet-stream" sparkle:edSignature="2FWlqi0T1Tw3zgD6fcR87KX3PoIucMLPpBvS63W1+PPBDDFacR0LfdnFTl+GBZr4bpQ3L2dmSe2q/78+34tAAA==" />
+    </item>
+  </channel>
 </rss>
