@@ -1,8 +1,12 @@
 # <img src="media/autounlock.png" width="36" height="36" alt=""> AutoUnlock
 
-Télécharge des morceaux depuis des liens Hypeddit, Droploud ou SoundCloud.
-
 **[Télécharger AutoUnlock pour macOS](https://github.com/MarcusElmett/AutoUnlock-releases/releases/latest/download/AutoUnlock.zip)**
+
+**AutoUnlock est une application macOS qui automatise les étapes nécessaires pour télécharger les morceaux mis à disposition par les artistes via Hypeddit et Droploud.**
+
+Collez un lien et laissez l’app s’occuper du partage de votre adresse e-mail, du suivi d’un artiste ou du repost d’un morceau sur SoundCloud, ou encore du suivi sur Spotify. Suivez la progression dans l’app et retrouvez le morceau téléchargé dans le Finder.
+
+Vous partez d’un lien SoundCloud ? AutoUnlock repère le lien Hypeddit ou Droploud partagé sur la page du morceau et lance le téléchargement.
 
 <table>
   <tr>
@@ -39,5 +43,13 @@ Télécharge des morceaux depuis des liens Hypeddit, Droploud ou SoundCloud.
 
 </details>
 
-- Suis la progression et retrouve les titres téléchargés avec leurs pochettes dans l’historique.
-- Ouvre les fichiers dans le Finder et installe les mises à jour depuis AutoUnlock.
+## Fonctionnalités
+
+- Quatre thèmes visuels au choix
+- Suivi des étapes en temps réel
+- Historique des 20 derniers titres téléchargés
+- Déplacement du fichier vers le Finder par glisser-déposer depuis l’app
+- Chrome intégré avec une session séparée, pour utiliser un autre compte SoundCloud ou Spotify
+- Épinglage de la fenêtre au premier plan
+- Choix du dossier de téléchargement
+- Notification sonore à la fin du téléchargement, désactivable
