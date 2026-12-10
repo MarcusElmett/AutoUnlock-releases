@@ -1,6 +1,6 @@
 # <img src="media/autounlock.png" width="36" height="36" alt=""> AutoUnlock
 
-**[Télécharger AutoUnlock pour macOS](https://github.com/MarcusElmett/AutoUnlock-releases/releases/latest/download/AutoUnlock.zip)**
+<a href="https://github.com/MarcusElmett/AutoUnlock-releases/releases/latest/download/AutoUnlock.zip"><img src="media/telecharger-metro.svg" width="302" height="44" alt="Télécharger AutoUnlock pour macOS"></a>
 
 **AutoUnlock est une application macOS qui automatise les étapes nécessaires pour télécharger les morceaux mis à disposition par les artistes via Hypeddit et Droploud.**
 
