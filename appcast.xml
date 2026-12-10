@@ -3,6 +3,12 @@
   <channel>
     <title>AutoUnlock</title>
     <item>
+      <title>AutoUnlock 2.1.8</title>
+      <sparkle:version>2.0.20261210121847</sparkle:version>
+      <sparkle:shortVersionString>2.1.8</sparkle:shortVersionString>
+      <enclosure url="https://github.com/MarcusElmett/AutoUnlock-releases/releases/download/build-2.0.20261210121847/AutoUnlock.zip" length="23053188" type="application/octet-stream" sparkle:edSignature="FbHV59+LtAqLVrr6xkN1BmkEFX5hWX3tzpoKwIJd5vU9lAjWNptAU1O5f7ZhNdPFOltRY1cmXKe5DaG37GqLDw==" />
+    </item>
+    <item>
       <title>AutoUnlock 2.1.7</title>
       <sparkle:version>2.0.20261210103859</sparkle:version>
       <sparkle:shortVersionString>2.1.7</sparkle:shortVersionString>
