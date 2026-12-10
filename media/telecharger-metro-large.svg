@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="302" height="44" viewBox="0 0 302 44">
-  <rect width="302" height="44" rx="22" fill="#8dedce"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="326" height="44" viewBox="0 0 326 44">
+  <rect width="326" height="44" rx="22" fill="#8dedce"/>
   <path d="M22 14v11m-4-4 4 4 4-4m-11 5v4h14v-4" fill="none" stroke="#2d153b" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="40" y="22" dominant-baseline="central" fill="#2d153b" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Télécharger AutoUnlock pour macOS</text>
 </svg>
