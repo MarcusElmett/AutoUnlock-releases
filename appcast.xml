@@ -8,47 +8,5 @@
       <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
       <enclosure url="https://github.com/MarcusElmett/AutoUnlock-releases/releases/download/build-2.0.20261210040412/AutoUnlock.zip" length="22399665" type="application/octet-stream" sparkle:edSignature="ppq6X/zPH91FoZfK0eY1NNVZCbiCoPp1n6Y6u3/kvujbNoUKBS5Z6XXNWNo7ca8ltl7IOOm3idYNfFAn3HiYDQ==" />
     </item>
-    <item>
-      <title>AutoUnlock 2.0.1</title>
-      <sparkle:version>2.0.20261210040001</sparkle:version>
-      <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
-      <enclosure url="https://github.com/MarcusElmett/AutoUnlock-releases/releases/download/build-2.0.20261210040001/AutoUnlock.zip" length="22400158" type="application/octet-stream" sparkle:edSignature="FhTnIwCG47ulAY1GHn2Y3/atLjkG6PCbAmwpgMsNy+5BFiCB1kz/+byckfc/nS71+X/hdACX1vLBYWcKO/3TDw==" />
-    </item>
-    <item>
-      <title>AutoUnlock 2.0.20261209161103</title>
-      <sparkle:version>2.0.20261209161103</sparkle:version>
-      <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
-      <enclosure url="https://github.com/MarcusElmett/AutoUnlock-releases/releases/download/build-2.0.20261209161103/AutoUnlock.zip" length="22398034" type="application/octet-stream" sparkle:edSignature="QgOD01G5t9CXBGWE38SViv0MEHUrhSW6UFuqOmZaOm04B6BhfcUA6Go67mk4BtTulr5wcKAFv+wwpehpO+g/Cg==" />
-    </item>
-    <item>
-      <title>AutoUnlock 2.0.20261209154846</title>
-      <sparkle:version>2.0.20261209154846</sparkle:version>
-      <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
-      <enclosure url="https://github.com/MarcusElmett/AutoUnlock-releases/releases/download/build-2.0.20261209154846/AutoUnlock.zip" length="22397177" type="application/octet-stream" sparkle:edSignature="MQ9TH8qgtOdAkTJ+vjDf/LqcLHbwf+L79nVBPL18XZWwLZ5VB00M5ufTTGyUGyw2nZKYQOjBQHdKQdtOuaVFAQ==" />
-    </item>
-    <item>
-      <title>AutoUnlock 2.0.20261209153935</title>
-      <sparkle:version>2.0.20261209153935</sparkle:version>
-      <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
-      <enclosure url="https://github.com/MarcusElmett/AutoUnlock-releases/releases/download/build-2.0.20261209153935/AutoUnlock.zip" length="22399515" type="application/octet-stream" sparkle:edSignature="XoUzH2KNRpnr+VZFU6UWfFTQ7vBcJQ42ONCMJEMuYeCr0o8OUHRoWm+sK4HHvap9xTexordrAfPHhvphs0HQBw==" />
-    </item>
-    <item>
-      <title>AutoUnlock 2.0.20261209150831</title>
-      <sparkle:version>2.0.20261209150831</sparkle:version>
-      <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
-      <enclosure url="https://github.com/MarcusElmett/AutoUnlock-releases/releases/download/build-2.0.20261209150831/AutoUnlock.zip" length="22398482" type="application/octet-stream" sparkle:edSignature="5hG9Lh+YlJQuWpE7CkejNTrZB7rrP3xU4k9oZbniCm4uLcGiOjurxs8GMDwS1d8LZ8brnLl9C7erdcpqthBRAg==" />
-    </item>
-    <item>
-      <title>AutoUnlock 2.0.20261209144923</title>
-      <sparkle:version>2.0.20261209144923</sparkle:version>
-      <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
-      <enclosure url="https://github.com/MarcusElmett/AutoUnlock-releases/releases/download/build-2.0.20261209144923/AutoUnlock-2.0.20261209144923.zip" length="22398278" type="application/octet-stream" sparkle:edSignature="ZcRlbl8SbPSTUZ1pKN9Y+Ph4J7yUoFXZZiPG1wUcRQjUFPajlk8dnZlQV9pF0tenHHcjMAJrRSB45TUY+E2xAg==" />
-    </item>
-    <item>
-      <title>AutoUnlock 2.0.20261209144002</title>
-      <sparkle:version>2.0.20261209144002</sparkle:version>
-      <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
-      <enclosure url="https://github.com/MarcusElmett/AutoUnlock-releases/releases/download/build-2.0.20261209144002/AutoUnlock-2.0.20261209144002.zip" length="22399215" type="application/octet-stream" sparkle:edSignature="2FWlqi0T1Tw3zgD6fcR87KX3PoIucMLPpBvS63W1+PPBDDFacR0LfdnFTl+GBZr4bpQ3L2dmSe2q/78+34tAAA==" />
-    </item>
   </channel>
 </rss>
