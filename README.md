@@ -2,7 +2,7 @@
 
 <a href="https://github.com/MarcusElmett/AutoUnlock-releases/releases/latest/download/AutoUnlock.zip"><img src="media/telecharger-metro-large.svg" width="326" height="44" alt="Télécharger AutoUnlock pour macOS"></a>
 
-**AutoUnlock est une application macOS qui automatise les étapes nécessaires pour télécharger les morceaux mis à disposition par les artistes via Hypeddit et Droploud.**
+**AutoUnlock est une application macOS qui automatise les étapes nécessaires pour télécharger les morceaux mis à disposition par les artistes via Hypeddit, Droploud et GateRush.**
 
 Collez un lien et laissez l’app s’occuper du partage de votre adresse e-mail, du suivi d’un artiste ou du repost d’un morceau sur SoundCloud, ou encore du suivi sur Spotify. Suivez la progression dans l’app et retrouvez le morceau téléchargé dans le Finder.
 
